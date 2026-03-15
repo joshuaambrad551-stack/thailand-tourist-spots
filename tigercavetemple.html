@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wat Pho</title>
+<link rel="stylesheet" href="styles/index_style.css">
+
+<!-- Internal CSS specific for Wat Pho page -->
+<style>
+.page-container {
+    display: flex;
+    min-height: calc(100vh - 100px);
+}
+
+/* Sidebar */
+.sidebar {
+    width:  250px;
+    background-color: #4fc3f7;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+/* Main content */
+.main-content {
+    flex: 1;
+    padding: 20px;
+}
+
+/* Center the images horizontally */
+.image-gallery {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.image-gallery img {
+    width: 400px; /* bigger images */
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+    transition: transform 0.3s;
+}
+
+.image-gallery img:hover {
+    transform: scale(1.05);
+}
+
+/* Shift text ~3 inches (288px) from left */
+.watarun-info {
+    max-width: 1000px;
+    margin-left: 0px;
+    margin-right: 0px;
+    text-align: justify;
+    line-height: 1.6;
+}
+
+/* Responsive: stack sidebar on small screens */
+@media screen and (max-width: 768px) {
+    .page-container {
+        flex-direction: column;
+    }
+    .sidebar {
+        width: 100%;
+        min-height: auto;
+    }
+    .main-content {
+        flex: none;
+    }
+    .watarun-info {
+        margin-left: 0; /* reset left margin on mobile */
+        margin-right: 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Header stays on top -->
+<header class="header">
+    <img src="image/tat_logo.png" alt="Thailand Tourism Logo" class="logo">
+    <div class="site-title">
+        <h1>Explore Thailand</h1>
+        <p>Your Guide to Thailand Tourist Spots</p>
+    </div>
+</header>
+
+<!-- Wrap sidebar + main content in a container -->
+<div class="page-container">
+
+    <div class="sidebar">
+        <div class="about-us">
+            <h3>About Us</h3>
+            <p>
+                Thailand is one of the most popular tourist destinations in Southeast Asia.
+                It is known for its beautiful beaches, rich culture, historic temples,
+                delicious food, and vibrant nightlife.
+            </p>
+        </div>
+
+       <div class="tourist-links">
+    <a href="grandpalace.html">Grand Palace</a>
+    <a href="watarun.html">Wat Arun</a>
+    <a href="watpho.html">Wat Pho</a>
+    <a href="watphrakaew.html">Wat Phra Kaew</a>
+    <a href="phiphiislands.html">Phi Phi Islands</a>
+    <a href="railaybeach.html">Railay Beach</a>
+    <a href="patongbeach.html">Patong Beach</a>
+    <a href="phangngabay.html">Phang Nga Bay</a>
+    <a href="chatuchakmarket.html">Chatuchak Market</a>
+    <a href="floatingmarket.html">Floating Market</a>
+    <a href="doisuthep.html">Doi Suthep</a>
+    <a href="whitetemple.html">White Temple</a>
+    <a href="erawanwaterfalls.html">Erawan Waterfalls</a>
+    <a href="similanislands.html">Similan Islands</a>
+    <a href="sukhothai.html">Sukhothai Historical Park</a>
+    <a href="ayutthaya.html">Ayutthaya Historical Park</a>
+    <a href="kohtao.html">Koh Tao</a>
+    <a href="kohsamui.html">Koh Samui</a>
+    <a href="tigercavetemple.html">Tiger Cave Temple</a>
+    <a href="khaoyai.html">Khao Yai National Park</a>
+</div>
+    </div>
+
+    <div class="main-content">
+        <div class="image-gallery">
+            <img src="image/tigercave1.jpg" alt="Wat Pho 2">
+            <img src="image/tigercave2.jpg" alt="Wat Pho 3">
+            <img src="image/tigercave3.jpg" alt="Wat Pho 4">
+            <img src="image/tigercave4.jpg" alt="Wat Pho 4">
+        </div>
+
+        <div class="watpho-info">
+            <h2>Tiger Cave Temple</h2>
+            <p>
+              Tiger Cave Temple (Wat Tham Suea) is a Buddhist temple complex near Krabi Town, southern Thailand. It is famed for its hilltop golden Buddha statue, panoramic views of the Andaman coast, and a challenging staircase climb of over 1,200 steps. The site serves both as a pilgrimage destination and a scenic viewpoint.</p>
+
+              <h3>Key facts</h3>
+               <ul>
+                <li>Location: Krabi, Thailand</li>
+                <li>Established: Late 1970s</li>
+                <li>AClimb: Approximately 1,237 steps to summit</li>
+                <li>Religion: Theravāda Buddhism</li>
+                <li>Notable feature: 278-meter summit with giant Buddha statue</li>
+            </ul>
+
+            <h3>History and religious significance</h3>
+            <p>
+           KThe temple was founded after monks meditating in the area discovered tiger paw prints in a cave, giving the site its name. Wat Tham Suea has since developed into a monastic center for meditation, maintaining forest monastery traditions. It remains active, with resident monks and frequent local devotees participating in Buddhist rituals.
+            </p>
+
+            <h3>Geography and ascent</h3>
+            <p>
+              The complex sits in a lush limestone valley surrounded by karst cliffs typical of Krabi’s landscape. Visitors ascend a steep staircase lined with monkeys and rest points to reach the summit. From there, sweeping views extend over rainforest, limestone peaks, and the town of Krabi below.
+            </p>
+
+            <h3>Features and attractions</h3>
+            
+            <p>At the base are meditation caves, smaller shrines, and a network of paths through tropical forest. The summit platform holds a large golden Buddha statue, pagoda, and bell tower. The caves contain tiger imagery, Buddha statues, and relics, while a separate area serves as living quarters for monks and nuns.</h3>
+
+            <h3>Tourism and visitor experience</h3>
+            
+            <p>Tiger Cave Temple is one of Krabi’s most visited spiritual and scenic sites. Despite the demanding climb, it attracts both international tourists and Thai pilgrims seeking merit or meditation practice. Respectful attire and hydration are advised due to the tropical heat and the temple’s sacred nature.</h3>
+               
+           
+        </div>
+    </div>
+
+</div>
+
+<footer class="site-footer">
+
+    <div class="footer-about">
+        <h3>About This Website</h3>
+        <p>This website is a guide for travelers to explore the top tourist spots in Thailand. All information is for educational purposes.</p>
+    </div>
+
+    <div class="footer-contact">
+        <h3>Contact Us</h3>
+        <p>Email: <a href="https://www.thaievisa.go.th" target="_blank">https://www.thaievisa.go.th</a></p>
+        <p>Instagram: <a href="https://www.instagram.com/thailandtourism" target="_blank">@ThailandTourism</a></p>
+        <p>Facebook: <a href="https://www.facebook.com/thailandtourism" target="_blank">ThailandTourismOfficial</a></p>
+    </div>
+
+    <div class="footer-map">
+        <h3>Thailand Map</h3>
+        <a href="https://www.google.com/maps/place/Thailand" target="_blank">
+            <img src="image/thailand_map.jpg" alt="Thailand Map" />
+        </a>
+    </div>
+
+    <!-- HOME BUTTON -->
+    <div class="footer-home">
+        <a href="index.html" class="home-btn">Home</a>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Thailand Tourist Guide. All rights reserved.</p>
+    </div>
+
+</footer>
+
+</body>
+</html>
+</header>
+
+
+
